@@ -11,3 +11,4 @@ Artificial Intelligence is the aspect that I am mostly interested in at present.
 Latex
 ===
 ![latex1](https://user-images.githubusercontent.com/32678121/59695174-c9ab4c00-91b7-11e9-8112-d5e0eb39dcad.png)
+![latex2](https://user-images.githubusercontent.com/32678121/59696172-7df9a200-91b9-11e9-89dc-2fb38fbf67fc.png)
