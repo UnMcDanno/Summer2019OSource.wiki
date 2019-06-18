@@ -5,7 +5,9 @@ Existing Software that addreses similar problems and how yours will be different
 Potential technologies you will use in your project; or any ideas about how where your technology might fit.
 The end product or goal.
 
-Artificial Intelligence is the aspect that I am mostly interested in at present. To specify, the image processing is the one that I'd like to dig in. The language that I know most commonly used for this aspect is tensorflow, 
+Artificial Intelligence is the aspect that I am mostly interested in at present. To specify, the image processing is the one that I'd like to dig in. The language that I know most commonly used for this aspect is tensorflow, and one project I'm looking at is [Find the Raccoon](https://towardsdatascience.com/how-to-train-your-own-object-detector-with-tensorflows-object-detector-api-bec72ecfe1d9). It is a project that aiming at detect the raccoon in either jpg or gif. Basically the method is to build a self-upgraded code and feed it with tons of raccoon images.
+
+I'm thinking of transferring math equations in picture-form(hopefully taken from cellphones) into latex files. This thought sparkled when I was exhausted with latex writing of finishing FOCS homework. Compared to the project I've mentioned above, mine seems to be a lot easier considering: 1) Images that need to be processed is fixed; 2) The edges/characteristics of the information that need to be analyzed are comparatively clear. However, there do may appear certain difficulties. For instance, different individuals have different writing habits (AKA fonts), and also the quality of images could be various. How to deal with these problems would be the greatest obstacle in my presence cognition.
 
 
 Latex
